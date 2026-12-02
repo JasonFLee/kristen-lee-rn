@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kristen Lee, BSN, RN | Emergency Department Nurse, Chicago</title>
+<meta name="description" content="Professional portfolio of Kristen Lee, BSN, RN, Emergency Department Registered Nurse at Northwestern Memorial Hospital, Chicago, IL.">
+<style>
+  :root{
+    --navy:#1f3a5f;
+    --navy-dark:#152a47;
+    --navy-soft:#eef2f8;
+    --ink:#1a1a1a;
+    --grey:#4a4a4a;
+    --line:#d5dce6;
+    --bg:#ffffff;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html{scroll-behavior:smooth;}
+  body{
+    font-family:"Segoe UI",Calibri,Arial,Helvetica,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.55;
+    font-size:16px;
+  }
+  a{color:var(--navy);}
+  .wrap{max-width:860px;margin:0 auto;padding:0 20px;}
+
+  /* Header nav */
+  header.site{
+    background:var(--navy-dark);
+    color:#fff;
+  }
+  header.site .wrap{
+    display:flex;align-items:center;justify-content:space-between;
+    padding-top:12px;padding-bottom:12px;flex-wrap:wrap;gap:8px;
+  }
+  header.site .brand{font-weight:700;letter-spacing:.04em;font-size:15px;text-transform:uppercase;}
+  header.site nav a{
+    color:#dbe4f0;text-decoration:none;font-size:14px;margin-left:18px;
+  }
+  header.site nav a:hover{color:#fff;text-decoration:underline;}
+  @media (max-width:640px){ header.site nav{display:none;} }
+
+  /* Hero */
+  .hero{
+    background:linear-gradient(180deg,var(--navy) 0%,var(--navy-dark) 100%);
+    color:#fff;
+    padding:56px 0 48px;
+    text-align:center;
+  }
+  .photo-wrap{
+    width:168px;height:168px;margin:0 auto 22px;position:relative;
+  }
+  .monogram{
+    width:168px;height:168px;border-radius:50%;
+    background:#2c4f7e;border:3px solid rgba(255,255,255,.55);
+    display:flex;align-items:center;justify-content:center;
+    font-size:56px;font-weight:700;letter-spacing:.06em;color:#fff;
+  }
+  .photo-wrap img{
+    position:absolute;inset:0;width:168px;height:168px;border-radius:50%;
+    object-fit:cover;border:3px solid rgba(255,255,255,.55);
+    background:#2c4f7e;
+  }
+  .hero h1{font-size:40px;line-height:1.15;letter-spacing:.01em;}
+  .hero .credentials{
+    margin-top:8px;font-size:17px;color:#cfe0f2;letter-spacing:.08em;text-transform:uppercase;
+  }
+  .hero .headline{
+    margin:16px auto 0;max-width:620px;font-size:19px;color:#eaf1f9;
+  }
+  .hero .meta{margin-top:10px;font-size:15px;color:#b9cde4;}
+  .hero .cta{margin-top:26px;}
+  .btn{
+    display:inline-block;background:#fff;color:var(--navy-dark);
+    padding:11px 22px;border-radius:6px;text-decoration:none;font-weight:600;font-size:15px;
+    margin:0 5px;
+  }
+  .btn.outline{
+    background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.75);
+  }
+  .btn:hover{opacity:.92;}
+
+  /* Sections */
+  section{padding:38px 0 6px;}
+  h2{
+    font-size:15px;letter-spacing:.14em;text-transform:uppercase;color:var(--navy);
+    border-bottom:2px solid var(--navy);padding-bottom:6px;margin-bottom:18px;
+  }
+  p{margin-bottom:12px;color:var(--grey);}
+  p strong, li strong{color:var(--ink);}
+
+  .cert-grid{
+    display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;
+  }
+  .cert{
+    background:var(--navy-soft);border:1px solid var(--line);border-radius:8px;
+    padding:14px 16px;
+  }
+  .cert .abbr{font-weight:700;color:var(--navy);font-size:17px;}
+  .cert .full{font-size:14px;color:var(--grey);}
+
+  .role{margin-bottom:26px;}
+  .role h3{font-size:18px;color:var(--ink);}
+  .role .org{color:var(--navy);font-weight:600;}
+  .role .dates{color:var(--grey);font-size:14.5px;margin-bottom:8px;}
+  ul{margin:0 0 6px 20px;color:var(--grey);}
+  li{margin-bottom:5px;}
+
+  .skills{display:flex;flex-wrap:wrap;gap:9px;}
+  .skill{
+    background:#fff;border:1.5px solid var(--navy);color:var(--navy);
+    border-radius:999px;padding:6px 14px;font-size:14.5px;font-weight:600;
+  }
+
+  .contact-box{
+    background:var(--navy-soft);border:1px solid var(--line);border-radius:10px;
+    padding:26px;text-align:center;margin-bottom:10px;
+  }
+  .contact-box p{margin-bottom:8px;}
+  .contact-box .email{font-size:19px;font-weight:700;}
+  .contact-box .btn{background:var(--navy);color:#fff;margin-top:10px;}
+
+  footer{
+    margin-top:44px;background:var(--navy-dark);color:#c6d4e6;
+    padding:22px 0;font-size:14px;text-align:center;
+  }
+</style>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap">
+    <div class="brand">Kristen Lee, BSN, RN</div>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#certifications">Certifications</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap">
+    <div class="photo-wrap">
+      <div class="monogram" aria-hidden="true">KL</div>
+      <!-- Replace photo.jpg in the site root with a professional headshot to update this photo. -->
+      <img src="/photo.jpg" alt="Kristen Lee, BSN, RN" onerror="this.style.display='none'">
+    </div>
+    <h1>Kristen Lee</h1>
+    <div class="credentials">BSN, RN</div>
+    <p class="headline">Emergency Department Registered Nurse at Northwestern Memorial Hospital</p>
+    <p class="meta">Level I Trauma Center &middot; Chicago, Illinois</p>
+    <div class="cta">
+      <a class="btn" href="/resume.pdf" download>Download Resume</a>
+      <a class="btn outline" href="#contact">Contact</a>
+    </div>
+  </div>
+</div>
+
+<main class="wrap">
+
+  <section id="about">
+    <h2>About</h2>
+    <p>Registered nurse with experience in emergency and internal medicine nursing. Strong clinical judgment, patient advocacy, and adaptability in high acuity settings, with a commitment to continuous learning and growth.</p>
+    <p>Kristen has been a registered nurse at Northwestern Memorial Hospital in Chicago since July 2022. She began in internal medicine, where she also served as a charge nurse and preceptor, and moved to the emergency department in October 2025. Along the way she completed travel assignments in float pool and inpatient neurology nursing.</p>
+  </section>
+
+  <section id="certifications">
+    <h2>Licensure &amp; Certifications</h2>
+    <div class="cert-grid">
+      <div class="cert"><div class="abbr">RN</div><div class="full">Registered Nurse</div></div>
+      <div class="cert"><div class="abbr">TNCC</div><div class="full">Trauma Nursing Core Course</div></div>
+      <div class="cert"><div class="abbr">ACLS</div><div class="full">Advanced Cardiovascular Life Support</div></div>
+      <div class="cert"><div class="abbr">BLS</div><div class="full">Basic Life Support</div></div>
+      <div class="cert"><div class="abbr">NIHSS</div><div class="full">NIH Stroke Scale Certified</div></div>
+      <div class="cert"><div class="abbr">Epic</div><div class="full">Epic EHR Proficiency</div></div>
+    </div>
+  </section>
+
+  <section id="experience">
+    <h2>Clinical Experience</h2>
+
+    <div class="role">
+      <h3>Emergency Department Registered Nurse</h3>
+      <div class="org">Northwestern Memorial Hospital &middot; Chicago, IL</div>
+      <div class="dates">October 2025 &ndash; Present</div>
+      <ul>
+        <li>Deliver emergency medical care for patients with diverse medical, surgical, and traumatic conditions in a Level I trauma center.</li>
+        <li>Perform rapid assessments, prioritize care, and initiate evidence-based interventions for critically ill patients.</li>
+        <li>Collaborate with medical providers to stabilize patients and coordinate timely treatment and disposition.</li>
+        <li>Triage patients based on clinical presentation and medical history.</li>
+      </ul>
+    </div>
+
+    <div class="role">
+      <h3>Internal Medicine Registered Nurse</h3>
+      <div class="org">Northwestern Memorial Hospital &middot; Chicago, IL</div>
+      <div class="dates">July 2022 &ndash; October 2025</div>
+      <ul>
+        <li>Managed care for patients with acute and chronic medical conditions, providing assessments, medication administration, and patient education.</li>
+        <li>Served as charge nurse, supporting care flow, staffing, and escalation of care.</li>
+        <li>Precepted new graduate nurses and nurse interns while participating in unit quality improvement initiatives.</li>
+      </ul>
+    </div>
+
+    <div class="role">
+      <h3>Travel Nurse, Float Pool</h3>
+      <div class="org">Penrose Hospital &middot; Colorado Springs, CO</div>
+      <div class="dates">June 2024 &ndash; August 2024</div>
+      <ul>
+        <li>Provided adaptable nursing care across multiple inpatient units as a float pool nurse.</li>
+        <li>Quickly integrated into new teams and workflows while maintaining high standards of patient safety and clinical care.</li>
+      </ul>
+    </div>
+
+    <div class="role">
+      <h3>Travel Nurse, Inpatient Neurology</h3>
+      <div class="org">Carle Foundation Hospital &middot; Urbana, IL</div>
+      <div class="dates">January 2024 &ndash; March 2024</div>
+      <ul>
+        <li>Provided inpatient neurology care, completing comprehensive assessments and collaborating with interdisciplinary teams to support continuity of care.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="skills">
+    <h2>Clinical Skills</h2>
+    <div class="skills">
+      <span class="skill">Epic EHR</span>
+      <span class="skill">Triage</span>
+      <span class="skill">Rapid Assessment</span>
+      <span class="skill">Medication Administration</span>
+      <span class="skill">Patient Education</span>
+      <span class="skill">Charge Nurse</span>
+      <span class="skill">Precepting</span>
+      <span class="skill">Care Coordination</span>
+    </div>
+  </section>
+
+  <section id="education">
+    <h2>Education</h2>
+    <p><strong>Bachelor of Science in Nursing (BSN), cum laude</strong><br>
+    Illinois Wesleyan University &middot; Bloomington, IL &middot; May 2022</p>
+  </section>
+
+  <section id="research">
+    <h2>Research &amp; Honors</h2>
+    <ul>
+      <li><strong>Poster Presenter</strong>, National Neonatal, Advanced Practice &amp; Mother Baby Nurses Conference, Fall 2021</li>
+      <li><strong>Dean&rsquo;s List</strong>, Illinois Wesleyan University</li>
+      <li><strong>Alumni Scholarship</strong>, Illinois Wesleyan University</li>
+    </ul>
+  </section>
+
+  <section id="leadership">
+    <h2>Leadership &amp; Community Involvement</h2>
+    <p><strong>Kappa Delta Sorority</strong><br>
+    Diversity, Equity &amp; Inclusion Committee &middot; Health and Wellness Chair</p>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <div class="contact-box">
+      <p>Chicago, Illinois</p>
+      <p class="email"><a href="mailto:Kristen.c.leee@gmail.com">Kristen.c.leee@gmail.com</a></p>
+      <a class="btn" href="/resume.pdf" download>Download Resume (PDF)</a>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">Kristen Lee, BSN, RN &middot; Emergency Department Registered Nurse &middot; Chicago, IL</div>
+</footer>
+
+</body>
+</html>
